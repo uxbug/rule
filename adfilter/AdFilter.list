@@ -67,6 +67,8 @@ DOMAIN,d1n8hflz8lhynp.cloudfront.net
 
 # Google Filter
 DOMAIN-SUFFIX,passwordsleakcheck-pa.googleapis.com
+DOMAIN,firebaseinstallations.googleapis.com
+DOMAIN,play.googleapis.com
 # common
 DOMAIN-SUFFIX,segment.io
 DOMAIN-SUFFIX,gdt.qq.com
@@ -128,9 +130,11 @@ URL-REGEX,^https?:\/\/.*\.didistatic.com\/static\/ad_oss\/.*
 
 # mi
 DOMAIN,verify.sec.xiaomi.com
+DOMAIN,health-midun.sec.xiaomi.com
 DOMAIN,static-verify.sec.xiaomi.com
 DOMAIN,font.sec.miui.com
 DOMAIN,i.mi.com
+DOMAIN,virus-engine.sec.intl.miui.com
 DOMAIN-SUFFIX,micloud.xiaomi.net
 DOMAIN,tracking.intl.miui.com
 DOMAIN,mcc.intl.inf.miui.com
